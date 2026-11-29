@@ -1,0 +1,62 @@
+# Guía didáctica: 🖥️ Desktop Environment Manager for Deepin / Debian
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Oxetivu
+
+Aprender a usar `gestor_escritorios.sh` pasu a pasu, entender cada opción y comprobar el resultáu.
+
+## Antes d’empezar
+
+An interactive, robust and automated Bash script for selecting, verifying, repairing and installing different desktop environments (Desktop Environments) on Deepin OS, Debian GNU/Linux and derived systems. In addition, it allows detecting installed environments and configuring which one boots automatically at login.
+
+## Pasu 1. Preparar l’entornu
+
+```bash
+git clone https://github.com/BENDER35/script_ver_deepin.git
+cd script_ver_deepin
+chmod +x gestor_escritorios.sh
+```
+
+## Pasu 2. Probar de forma segura
+
+Executa primero l’ayuda o’l modo simulación (si esiste) y llee la salida:
+
+```bash
+./gestor_escritorios.sh --help
+```
+
+## Pasu 3. Executar un casu real
+
+```bash
+cd /home/bender/Descargas/script_ver_deepin
+chmod +x gestor_escritorios.sh
+```
+
+## Pasu 4. Comprobar
+
+- Mira los ficheros xeneraos y la salida de terminal.
+- Usa `git status` pa confirmar que nun hai cambeos inesperaos.
+- Si da fallu, vuelve executar con `--help` y revisa los requisitos.
+
+## Exercicios
+
+1. Executa el script con cada opción principal y anota les diferencies.
+2. Cambia un parámetru y esplica cómo cambia’l resultáu.
+3. Restaura l’estáu inicial con `git checkout -- .`.
+
+## Problemes habituales
+
+| Síntoma | Aición |
+|---|---|
+| `Permission denied` | `chmod +x gestor_escritorios.sh` |
+| Falta un módulu de Python | `python3 -m pip install <módulu>` |
+| L’espeyu nun sincroniza | Comprueba los secretos `GITLAB_TOKEN` / `GH_TOKEN` |
+
+## Glosariu
+
+- **script**: ficheru con instrucciones pa automatizar una xera.
+- **espeyu**: copia idéntica del repositoriu n’otra plataforma.
+- **dry-run**: simulación que nun cambia nada.
+
+Pa más contestu: An interactive, robust and automated Bash script for selecting, verifying, repairing and installing different desktop environments (Desktop Environments) on Deepin OS, Debian GNU/Linux and derived systems. In addition, it allows detecting installed environments and configuring which one boots automatically at login..

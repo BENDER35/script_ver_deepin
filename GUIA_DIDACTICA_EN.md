@@ -1,0 +1,62 @@
+# Didactic guide: 🖥️ Desktop Environment Manager for Deepin / Debian
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+## Goal
+
+Learn how to use `gestor_escritorios.sh` step by step, understand each option and verify the result.
+
+## Before you start
+
+An interactive, robust and automated Bash script for selecting, verifying, repairing and installing different desktop environments (Desktop Environments) on Deepin OS, Debian GNU/Linux and derived systems. In addition, it allows detecting installed environments and configuring which one boots automatically at login.
+
+## Step 1. Prepare the environment
+
+```bash
+git clone https://github.com/BENDER35/script_ver_deepin.git
+cd script_ver_deepin
+chmod +x gestor_escritorios.sh
+```
+
+## Step 2. Test safely
+
+Run the help or dry-run mode first (if available) and read the output:
+
+```bash
+./gestor_escritorios.sh --help
+```
+
+## Step 3. Run a real case
+
+```bash
+cd /home/bender/Descargas/script_ver_deepin
+chmod +x gestor_escritorios.sh
+```
+
+## Step 4. Verify
+
+- Check the generated files and terminal output.
+- Run `git status` to confirm no unexpected changes.
+- If something fails, rerun with `--help` and review the requirements.
+
+## Exercises
+
+1. Run the script with each main option and note the differences.
+2. Change one parameter and explain how the result changes.
+3. Restore the initial state with `git checkout -- .`.
+
+## Troubleshooting
+
+| Symptom | Action |
+|---|---|
+| `Permission denied` | `chmod +x gestor_escritorios.sh` |
+| Missing Python module | `python3 -m pip install <module>` |
+| Mirror not syncing | Check `GITLAB_TOKEN` / `GH_TOKEN` secrets |
+
+## Glossary
+
+- **script**: file with instructions to automate a task.
+- **mirror**: identical copy of the repository on another platform.
+- **dry-run**: simulation that changes nothing.
+
+For more context: An interactive, robust and automated Bash script for selecting, verifying, repairing and installing different desktop environments (Desktop Environments) on Deepin OS, Debian GNU/Linux and derived systems. In addition, it allows detecting installed environments and configuring which one boots automatically at login..

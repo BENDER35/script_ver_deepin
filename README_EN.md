@@ -1,0 +1,50 @@
+# 🖥️ Desktop Environment Manager for Deepin / Debian
+
+[Español](README.md) · [English](README_EN.md) · [Bable/Asturianu](README_AST.md) · [Guía ES](GUIA_DIDACTICA.md) · [Guía EN](GUIA_DIDACTICA_EN.md) · [Guía AST](GUIA_DIDACTICA_AST.md)
+
+> Documentation available in Spanish, English and Asturian (bable).
+
+## Description
+
+An interactive, robust and automated Bash script for selecting, verifying, repairing and installing different desktop environments (Desktop Environments) on Deepin OS, Debian GNU/Linux and derived systems. In addition, it allows detecting installed environments and configuring which one boots automatically at login.
+
+## Main files
+
+- `gestor_escritorios.sh`
+
+
+## Requirements
+
+- Git and a Bash terminal (Linux, macOS or WSL).
+- Python 3 or PowerShell depending on the script.
+- Execute permission: `chmod +x *.sh`.
+
+## Installation
+
+```bash
+git clone https://github.com/BENDER35/script_ver_deepin.git
+cd script_ver_deepin
+chmod +x *.sh scripts/*.sh 2>/dev/null || true
+```
+
+## Usage
+
+```bash
+cd /home/bender/Descargas/script_ver_deepin
+chmod +x gestor_escritorios.sh
+```
+
+Run `--help` to see the actual options.
+
+## Automatic mirror
+
+Bidirectional synchronization GitHub ↔ GitLab using GitHub Actions and GitLab CI. Tokens are stored as secrets (`GITLAB_TOKEN` on GitHub, `GH_TOKEN` on GitLab).
+
+- GitHub: `BENDER35/script_ver_deepin`
+- GitLab: `bender35/script_ver_deepin`
+
+To force a manual sync, run `scripts/mirror-to-gitlab.sh` or `scripts/mirror-to-github.sh`.
+
+## License
+
+See the `LICENSE` file in the repository.
