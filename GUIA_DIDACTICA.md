@@ -354,3 +354,9 @@ Test the knowledge acquired with this guide:
 1. **Add a new environment:** Modify the `obtener_paquetes_entorno()` function in `gestor_escritorios.sh` to include a *tiling window manager* like `i3` or `bspwm`.
 2. **Logging (Logging):** Modify the script so that each successful installation or default environment change saves a record with date and time in `/var/log/gestor_escritorios.log`.
 3. **Disk space check:** Add a validation with `df -h /` before launching `apt-get install` to ensure the system has at least 2 GB of free space before proceeding.
+
+## Apéndice: Windows
+
+1. Instala WSL2 con `wsl --install` y trabaja desde la distro Ubuntu.
+2. Para sincronizar espejos desde PowerShell, define `GITLAB_TOKEN` o `GH_TOKEN` y ejecuta el `.ps1` correspondiente en `scripts/`.
+3. Comprueba el resultado con `git status` y con `git ls-remote` en ambas plataformas.

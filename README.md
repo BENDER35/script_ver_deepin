@@ -158,3 +158,17 @@ The script includes a module to define which environment should boot automatical
 ## 📚 Additional Documentation
 
 To understand the Linux graphical architecture in depth, the functioning of DDE and the step-by-step analysis of each script function, consult the [Didactic Guide](file:///home/bender/Descargas/script_ver_deepin/GUIA_DIDACTICA.md).
+
+## Uso en Windows
+
+- **WSL2 (recomendado):** `wsl --install`, después abre Ubuntu y ejecuta los scripts `.sh` como en Linux.
+- **PowerShell nativo:** los scripts de espejo tienen versión `.ps1` en `scripts/`:
+
+```powershell
+$env:GITLAB_TOKEN = "tu-token-de-gitlab"
+.\scripts\mirror-to-gitlab.ps1
+$env:GH_TOKEN = "tu-token-de-github"
+.\scripts\mirror-to-github.ps1
+```
+
+- Si el script principal solo existe en Bash, ejecútalo desde WSL o Git Bash.
