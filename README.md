@@ -1,4 +1,9 @@
-# 🖥️ Desktop Environment Manager for Deepin / Debian
+# Mirror Status
+- GitHub: https://github.com/BENDER35/script_ver_deepin
+- GitLab: https://gitlab.com/BENDER_5000/script_ver_deepin
+
+This project is mirrored between GitHub and GitLab for backup and accessibility.
+
 
 An interactive, robust and automated Bash script for selecting, verifying, repairing and installing different desktop environments (Desktop Environments) on **Deepin OS**, **Debian GNU/Linux** and derived systems. In addition, it allows **detecting installed environments and configuring which one boots automatically at login**.
 
